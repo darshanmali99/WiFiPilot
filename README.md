@@ -2,11 +2,13 @@
 
 **Wi-Fi works beside the router but slows down at your desk?** Compare both spots on a Windows laptop. WiFiPilot measures the delay to your router separately from internet speed and suggests what to try first.
 
-## [⬇ Download WiFiPilot.exe for Windows](https://github.com/darshanmali99/WiFiPilot/releases/download/v0.3.1-beta/WiFiPilot.exe)
+## [⬇ Download WiFiPilot.exe for Windows](https://github.com/darshanmali99/WiFiPilot/releases/download/v0.3.0-beta/WiFiPilot.exe)
 
-**Free · Windows 10/11 x64 · Portable beta 0.3.1 · MIT**
+**Free · Windows 10/11 x64 · Portable beta 0.3 · MIT**
 
-[Release files and checksum](https://github.com/darshanmali99/WiFiPilot/releases/tag/v0.3.1-beta)  ·  [User guide](GUIDE.md)  ·  [Privacy](PRIVACY.md)  ·  [Source ZIP](https://github.com/darshanmali99/WiFiPilot/archive/refs/tags/v0.3.1-beta.zip)
+[Release files and checksum](https://github.com/darshanmali99/WiFiPilot/releases/tag/v0.3.0-beta)  ·  [User guide](GUIDE.md)  ·  [Privacy](PRIVACY.md)  ·  [Source ZIP](https://github.com/darshanmali99/WiFiPilot/archive/refs/heads/main.zip)
+
+The 0.3.1 band selection fix is available in the source ZIP. The downloadable executable above is still 0.3.0 until the updated release is uploaded.
 
 Download the single **WiFiPilot.exe** file and open it from Downloads. No installer, account, subscription or router password required. Requires .NET Framework 4.8. This beta is unsigned, so Windows may show a warning. Keep Windows protections on. If blocked, use the [build instructions](CONTRIBUTING.md) or ask your administrator.
 

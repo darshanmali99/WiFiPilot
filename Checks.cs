@@ -68,6 +68,14 @@ class Checks
         a = Demo();
         a.Profile = "";
         Expect(!a.CanRequest("5"), "Missing profile blocked");
+        Expect(SwitchSupport.Reason("home", 0, 1, 1, 0, 7, 4) == null &&
+                   SwitchSupport.Reason("home", 0, 1, 1, 0, 9, 8) == null &&
+                   SwitchSupport.Reason("home", 0, 1, 1, 0, 4, 2) == null,
+               "WPA2, WPA3 and WPA Personal profiles supported");
+        Expect(SwitchSupport.Reason("", 0, 1, 1, 0, 7, 4).Contains("Save") &&
+                   SwitchSupport.Reason("home", 0, 1, 1, 1, 6, 4).Contains("enterprise") &&
+                   SwitchSupport.Reason("home", 0, 1, 0, 0, 1, 0).Contains("encryption"),
+               "Read-only reason identifies profile, enterprise or open network");
         a = Demo();
         var other = Demo();
         other.Mac[0] = 3;

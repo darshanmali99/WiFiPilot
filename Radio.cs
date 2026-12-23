@@ -49,6 +49,7 @@ internal sealed class Link : Radio
     public string Name, Profile, Phy;
     public byte[] Ssid;
     public bool Personal;
+    public string SwitchNote;
     public double Rx, Tx;
     public List<Radio> Visible = new List<Radio>();
     public bool Same(Link b)
@@ -67,6 +68,24 @@ internal sealed class Link : Radio
     {
         return Personal && Profile.Length > 0 &&
                (band == "Auto" || ((band == "5" || band == "2.4") && band != Band && Target(band) != null));
+    }
+}
+internal static class SwitchSupport
+{
+    // Windows authenticates with the existing profile; the app never reads its key.
+    internal static string Reason(string profile, int mode, int bssType, int secure, int oneX, int auth, int cipher)
+    {
+        if (String.IsNullOrEmpty(profile) || mode != 0)
+            return "Save this Wi-Fi network in Windows, then reconnect and refresh.";
+        if (bssType != 1)
+            return "Band selection needs a normal Wi-Fi access point connection.";
+        if (oneX != 0 || auth == 3 || auth == 6 || auth == 8 || auth == 11)
+            return "This appears to be an enterprise Wi-Fi profile. Choose the band in Windows or ask your network administrator.";
+        if (secure == 0 || cipher == 0)
+            return "This Wi-Fi connection has no supported encryption. Choose the band in Windows.";
+        if (auth != 4 && auth != 7 && auth != 9)
+            return "This Wi-Fi security type is not supported for band selection. Choose the band in Windows.";
+        return null;
     }
 }
 internal sealed class Wifi : IDisposable
@@ -168,8 +187,9 @@ internal sealed class Wifi : IDisposable
             a.Signal = Math.Max(0, Math.Min(100, I(p, 576)));
             a.Rx = (uint)I(p, 580) / 1000.0;
             a.Tx = (uint)I(p, 584) / 1000.0;
-            a.Personal = I(p, 4) == 0 && I(p, 556) == 1 && I(p, 588) != 0 && I(p, 592) == 0 &&
-                         (I(p, 596) == 7 || I(p, 596) == 9) && new[] { 4, 8, 9, 10 }.Contains(I(p, 600));
+            a.SwitchNote = SwitchSupport.Reason(a.Profile, I(p, 4), I(p, 556), I(p, 588), I(p, 592),
+                                                I(p, 596), I(p, 600));
+            a.Personal = a.SwitchNote == null;
         }
         finally
         {

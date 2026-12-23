@@ -2,11 +2,11 @@
 
 **Wi-Fi works beside the router but slows down at your desk?** Compare both spots on a Windows laptop. WiFiPilot measures the delay to your router separately from internet speed and suggests what to try first.
 
-## [⬇ Download WiFiPilot.exe for Windows](https://github.com/darshanmali99/WiFiPilot/releases/download/v0.3.0-beta/WiFiPilot.exe)
+## [⬇ Download WiFiPilot.exe for Windows](https://github.com/darshanmali99/WiFiPilot/releases/download/v0.3.1-beta/WiFiPilot.exe)
 
-**Free · Windows 10/11 x64 · Portable beta 0.3 · MIT**
+**Free · Windows 10/11 x64 · Portable beta 0.3.1 · MIT**
 
-[Release files and checksum](https://github.com/darshanmali99/WiFiPilot/releases/tag/v0.3.0-beta)  ·  [User guide](GUIDE.md)  ·  [Privacy](PRIVACY.md)  ·  [Source ZIP](https://github.com/darshanmali99/WiFiPilot/archive/refs/tags/v0.3.0-beta.zip)
+[Release files and checksum](https://github.com/darshanmali99/WiFiPilot/releases/tag/v0.3.1-beta)  ·  [User guide](GUIDE.md)  ·  [Privacy](PRIVACY.md)  ·  [Source ZIP](https://github.com/darshanmali99/WiFiPilot/archive/refs/tags/v0.3.1-beta.zip)
 
 Download the single **WiFiPilot.exe** file and open it from Downloads. No installer, account, subscription or router password required. Requires .NET Framework 4.8. This beta is unsigned, so Windows may show a warning. Keep Windows protections on. If blocked, use the [build instructions](CONTRIBUTING.md) or ask your administrator.
 
@@ -33,7 +33,7 @@ Each internet test uses up to **49 MB plus overhead**. Cloudflare sees your publ
 
 Speeds are estimates from three rounds in each direction. WiFiPilot shows the middle result and the range. A single test cannot prove a laptop fault or an internet provider problem.
 
-**Band switching is optional.** It works with supported saved WPA2/WPA3 Personal profiles sharing one Wi-Fi name. You confirm each switch. It can briefly disconnect the laptop. Windows may switch back. WiFiPilot leaves router settings alone.
+**Band switching is optional.** It works with saved WPA, WPA2 or WPA3 Personal profiles sharing one Wi-Fi name. You confirm each switch. It can briefly disconnect the laptop. Windows may switch back. WiFiPilot leaves router settings alone. If the buttons are disabled, read the reason shown in the Band selection panel. Separate Wi-Fi names must be selected in Windows.
 
 ## Help improve WiFiPilot
 

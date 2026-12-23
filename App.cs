@@ -8,7 +8,7 @@ using System.Windows.Controls;
 using System.Windows.Markup;
 
 [assembly:AssemblyTitle("WiFiPilot")]
-[assembly:AssemblyVersion("0.3.0.0")]
+[assembly:AssemblyVersion("0.3.1.0")]
 namespace WiFiPilot
 {
 internal class App
@@ -141,7 +141,7 @@ internal class App
                                        : Option("2.4") + "      " + Option("5"));
         Put("BandHint", a == null ? "No router login required."
                         : !a.Personal
-                            ? "Switching requires a saved WPA2 or WPA3 Personal profile with supported encryption."
+                            ? (a.SwitchNote ?? "Band selection is unavailable for this connection.")
                             : "Try 5 GHz near the router or 2.4 GHz for range. Windows can switch back automatically.");
     }
     static System.Windows.Media.Brush Color(string c)

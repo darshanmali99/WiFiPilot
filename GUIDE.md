@@ -33,7 +33,7 @@ The built-in diagnosis uses simple rules. Examples include signal below 45%, ave
 ## Compatibility
 
 - The active wireless connection is read through Windows Native Wi-Fi. No fixed network name, brand or hardware address is required.
-- Band buttons target visible radios under the same network name on a saved, supported WPA2/WPA3 Personal profile. Windows performs authentication. A shared name alone does not prove two radios belong to one router. Use switching only on your own trusted network.
+- Band buttons target visible radios under the same network name on a saved WPA, WPA2 or WPA3 Personal profile. Windows performs authentication. A shared name alone does not prove two radios belong to one router. Use switching only on your own trusted network.
 - Other profiles can still run diagnostics when Windows exposes the connection. Enterprise, open and unsupported profiles have switching disabled. For separate names, connect to the desired network in Windows. No dedicated 6 GHz switching or multi-link controls.
 - No provider login, speed restriction changes or router configuration. Devices with multiple active Wi-Fi adapters, blocked Wi-Fi APIs or a missing Windows WLAN service may be unable to run tests. Public ping and router delay use IPv4. Other route detection is best effort.
 

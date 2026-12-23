@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+*.pdb
+*.user
+*.pfx
+*.key
+*.log
